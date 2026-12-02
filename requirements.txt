@@ -1,0 +1,18 @@
+# Core LangChain packages
+langchain
+langchain-community
+langchain-openai
+langchain-text-splitters
+
+# OpenAI API client and tokenizer
+openai
+tiktoken
+
+# PDF text extraction
+pypdf
+
+# FAISS vector database (CPU version)
+faiss-cpu
+
+# Jupyter kernel support for Visual Studio Code
+ipykernel
